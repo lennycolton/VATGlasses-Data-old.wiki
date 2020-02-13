@@ -1,0 +1,1 @@
+VATGlasses Sector Files are the backbone of the system. They are maintained by the community, which ensures that all data is correct, up-to-date, and error-free.
