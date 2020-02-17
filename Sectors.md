@@ -12,9 +12,9 @@ The Sectors file defines Sectors (the lowest level of airspace division) for the
 
 5.) `Type` - Sets the type of sector recorded.
 
-_* `0` Defines a Polygon Sector_
+* _`0` Defines a Polygon Sector_
 
-_* `1` Defines a Circular Sector`_
+* _`1` Defines a Circular Sector`_
 
 _Any other values will cause the sector to be ignored._
 
