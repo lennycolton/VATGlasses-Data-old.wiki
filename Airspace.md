@@ -14,11 +14,11 @@ _The following is a valid entry:_
 
 _`|351,352,353,ABC/47,ABC/48,XYZ/143|`, where:_
 
-_* 351, 352, and 353 are sectors in the current pack._
+* _351, 352, and 353 are sectors in the current pack._
 
-_* ABC/47 and ABC/48 are sectors 47 and 48 in the ABC pack._
+* _ABC/47 and ABC/48 are sectors 47 and 48 in the ABC pack._
 
-_* XYZ/143 is sector 143 in the XYZ pack._
+* _XYZ/143 is sector 143 in the XYZ pack._
 
 3.) `Owners` - A pipe-delimited section, allowing an Airspace entry to have a variable length, above the minimum 5 sections. Each Owner entry is comma-delimited.
 
@@ -38,26 +38,26 @@ _The following is a valid entry:_
 
 `|EUROCONTROL/4,0,24500,|`, where:
 
-_* EUROCONTROL/4 is Controller 4 in the EUROCONTROL pack._
+* _EUROCONTROL/4 is Controller 4 in the EUROCONTROL pack._
 
-_* The position should not be shown as an approach unit._
+* _The position should not be shown as an approach unit._
 
-_* The minimum altitude has been modified to FL245._
+* _The minimum altitude has been modified to FL245._
 
-_* There is no maximum altitude._
+* _There is no maximum altitude._
 
 4.) `Name` - The name to be displayed for the position. Should be short, for identification purposes only. Duplicates permitted.
 
 _Examples:_
 
-_* `London Information`._
+* _`London Information`._
 
-_* `London Brecon`._
+* _`London Brecon`._
 
 5.) `Description` - May be left blank. A more in-depth description of the position or special instructions to network users.
 
 _Examples:_
 
-_* `Information service for traffic outside of controlled airspace only`._
+* _`Information service for traffic outside of controlled airspace only`._
 
-_* `Combination of real-world London sectors 5 and 8`._
+* _`Combination of real-world London sectors 5 and 8`._
