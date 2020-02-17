@@ -8,7 +8,7 @@ The format is as follows:
 
 1.) `ID` - Any string value. Must be unique, not required to be sorted or contiguous.
 
-2.) `Sectors` - A comma-delimited section, containing a list of sector IDs. These may reference the current pack, or another pack, through the format `<Pack ID>/<Sector ID>`.
+2.) `Sectors` - A comma-delimited section, containing a list of Sector IDs. These may reference the current pack, or another pack, through the format `<Pack ID>/<Sector ID>`.
 
 _The following is a valid entry:_
 
@@ -20,7 +20,7 @@ _* ABC/47 and ABC/48 are sectors 47 and 48 in the ABC pack._
 
 _* XYZ/143 is sector 143 in the XYZ pack._
 
-3.) `Owners` - The Owners section is pipe-delimited, allowing an Airspace entry to have a variable length, above the minimum 5 sections. Each Owner entry is comma-delimited.
+3.) `Owners` - A pipe-delimited section, allowing an Airspace entry to have a variable length, above the minimum 5 sections. Each Owner entry is comma-delimited.
 
 _The format is as follows:_
 
