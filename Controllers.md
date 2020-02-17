@@ -8,7 +8,7 @@ The Controllers file defines all valid positions for the sector pack. The data i
 
 3.) `End` - The section of the logon callsign after the final `_` character.
 
-4.) `Frequency` - The primary frequency of the position (Used to differentiate between multiple positions with the same start/end combination. A value of 199.998 will result in the position being ignored).
+4.) `Frequency` - The primary frequency of the position, recorded as a decimal value with 3 decimal places. Used to differentiate between multiple positions with the same start/end combination. A value of 199.998 will result in the position being ignored.
 
 5.) `FIR` - The code of FIR within which the position lies (Must match a code from the [FIRs](FIRs) file.
 
