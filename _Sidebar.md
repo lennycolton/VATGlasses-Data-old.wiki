@@ -9,3 +9,4 @@
 #### [Countries](https://github.com/lennycolton/VATGlasses-Data/wiki/Countries)
 #### [FIRs](https://github.com/lennycolton/VATGlasses-Data/wiki/FIRs)
 ### [Favourite Files](https://github.com/lennycolton/VATGlasses-Data/wiki/Favourites)
+### [Installation](https://github.com/lennycolton/VATGlasses-Data/wiki/Installation)
