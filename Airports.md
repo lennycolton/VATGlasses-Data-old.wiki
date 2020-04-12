@@ -1,4 +1,4 @@
-The Airports file defines Airports for the programmes. The data is formatted as a pipe (`|`) delimited file with a `.txt` extension. The format is as follows:
+The Airports file defines Airports for the program. The data is formatted as a pipe (`|`) delimited file with a `.txt` extension. The format is as follows:
 
 `ID|ICAO Code|Name|Latitude|Longitude|Aliases|FIR|Top-Down 1|Top-Down 2|...|Final Top-Down;Comments`
 
