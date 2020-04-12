@@ -8,5 +8,5 @@
 #### [Airports](https://github.com/lennycolton/VATGlasses-Data/wiki/Airports)
 #### [Countries](https://github.com/lennycolton/VATGlasses-Data/wiki/Countries)
 #### [FIRs](https://github.com/lennycolton/VATGlasses-Data/wiki/FIRs)
-### [Favourite Files](https://github.com/lennycolton/VATGlasses-Data/wiki/Favourites)
+### [User Files](https://github.com/lennycolton/VATGlasses-Data/wiki/User-Files)
 ### [Installation](https://github.com/lennycolton/VATGlasses-Data/wiki/Installation)
