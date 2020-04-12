@@ -1,1 +1,0 @@
-File name begins with `fav`. These files must be left intact and blank.
