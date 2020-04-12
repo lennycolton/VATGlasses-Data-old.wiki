@@ -1,4 +1,4 @@
-The Countries file stores the ICAO country codes used for Airports and FIRs. The data is formatted as a pipe (|) delimited file with a .txt extension.
+The Countries file stores the ICAO country codes used for Airports and FIRs. The data is formatted as a pipe (`|`) delimited file with a `.txt` extension.
 
 `Country Name|ICAO Code`
 
